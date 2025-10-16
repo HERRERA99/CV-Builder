@@ -1,0 +1,139 @@
+/* Utiliza la fuente Inter para un aspecto moderno */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    color: #333;
+    background-color: #f4f7f9;
+}
+
+/* Contenedor principal de la aplicación */
+.app-container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column; /* Por defecto (móvil): apilado vertical */
+    align-items: stretch;
+}
+
+/* ------------------------------------------------------------------- */
+/* PANEL IZQUIERDO: EDITOR (FORMULARIOS)                               */
+/* ------------------------------------------------------------------- */
+
+.editor-panel {
+    padding: 30px 20px;
+    background-color: #ffffff;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    z-index: 10;
+}
+
+.editor-panel h1 {
+    color: #007bff;
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 25px;
+    padding-bottom: 10px;
+    border-bottom: 3px solid #f0f0f0;
+}
+
+/* Estilos de los formularios dentro del editor */
+.editor-panel h2 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #4a4a4a;
+    margin-top: 30px;
+    margin-bottom: 15px;
+    border-left: 5px solid #007bff;
+    padding-left: 10px;
+}
+
+
+/* ------------------------------------------------------------------- */
+/* PANEL DERECHO: VISTA PREVIA (CV)                                    */
+/* ------------------------------------------------------------------- */
+
+.cv-panel {
+    flex-grow: 1;
+    padding: 20px;
+    background-color: #f4f7f9;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centra el documento A4 */
+}
+
+.cv-panel h2 {
+    color: #6c757d;
+    font-size: 1.25rem;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+/* ------------------------------------------------------------------- */
+/* DISEÑO DE DOCUMENTO A4 (Dentro de CV.jsx)                           */
+/* ------------------------------------------------------------------- */
+
+/* Este es el contenedor que simula el papel A4 */
+/* Asegúrate de que tu componente CV renderice el contenido dentro de un div con esta clase */
+.cv-document {
+    /* Dimensiones aproximadas de A4 (21cm x 29.7cm) */
+    width: 21cm;
+    min-height: 29.7cm;
+    /* Sombras y fondo para simular una hoja de papel */
+    background-color: #ffffff;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+    margin: 30px 0; /* Espacio arriba y abajo */
+    border-radius: 4px;
+
+    /* Relleno interno para el contenido del CV (márgenes típicos) */
+    padding: 2.5cm 2.5cm;
+    overflow-x: hidden;
+}
+
+/* Adaptación del tamaño del documento en pantallas muy pequeñas */
+@media (max-width: 768px) {
+    .cv-document {
+        width: 100%;
+        min-height: 700px;
+        margin: 20px 0;
+        padding: 4vw; /* Márgenes fluidos */
+        box-shadow: none; /* Quitar sombra para que parezca una sección */
+        border: 1px solid #ddd;
+    }
+    .cv-panel {
+        padding: 0 10px;
+    }
+}
+
+
+/* ------------------------------------------------------------------- */
+/* MEDIA QUERY PARA ESCRITORIO (Diseño de dos columnas)                */
+/* ------------------------------------------------------------------- */
+
+@media (min-width: 1024px) {
+    .app-container {
+        flex-direction: row; /* Pasa a diseño de dos columnas */
+    }
+
+    .editor-panel {
+        /* Fija el panel de formularios a la izquierda y permite desplazamiento */
+        width: 450px; /* Ancho fijo para el panel de edición */
+        min-width: 400px;
+        max-width: 40%; /* Evita que crezca demasiado en pantallas ultra anchas */
+        overflow-y: auto;
+        height: 100vh;
+        position: sticky;
+        top: 0;
+    }
+
+    .cv-panel {
+        /* El panel de vista previa toma el resto del espacio */
+        flex: 1;
+        overflow-y: auto; /* Permite desplazamiento para ver el CV completo */
+        height: 100vh;
+        padding-top: 30px; /* Ajuste para el margen del documento */
+    }
+}

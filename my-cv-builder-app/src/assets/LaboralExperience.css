@@ -1,0 +1,128 @@
+/* ------------------------------------------------------------------- */
+/* CONTENEDOR PRINCIPAL Y CABECERA (Acordeón)                          */
+/* ------------------------------------------------------------------- */
+
+.Laboral {
+    /* Reutiliza el estilo base del contenedor de sección */
+    margin-bottom: 30px;
+    padding: 15px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+}
+
+.laboral-header-toggle {
+    /* Reutiliza el estilo del header de acordeón */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 0;
+    cursor: pointer;
+    user-select: none;
+    transition: background-color 0.2s;
+}
+
+.laboral-header-toggle:hover {
+    background-color: #f0f0f0;
+    border-radius: 4px;
+}
+
+.laboral-header-toggle h2 {
+    /* Reutiliza el estilo del título de sección del editor */
+    font-size: 1.35rem;
+    font-weight: 600;
+    color: #007bff;
+    margin: 0;
+    padding-bottom: 5px;
+    border-bottom: 2px solid #007bff;
+    line-height: 1.2;
+}
+
+.laboral-header-toggle span {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #007bff;
+    margin-left: 10px;
+}
+
+.laboral-content {
+    margin-top: 20px;
+    padding-top: 10px;
+    border-top: 1px solid #e0e0e0;
+}
+
+/* ------------------------------------------------------------------- */
+/* FORMULARIO DE EXPERIENCIA LABORAL (LaboralForm)                     */
+/* ------------------------------------------------------------------- */
+
+.laboral-form {
+    display: flex;
+    flex-direction: column;
+    /* Los estilos de .form-group y input son heredados de GeneralInfo.css */
+}
+
+/* Estilo específico para el campo de Descripción (textarea) */
+.description-textarea {
+    padding: 10px 12px;
+    font-size: 1rem;
+    border: 2px solid #ccc;
+    border-radius: 6px;
+    transition: border-color 0.3s, box-shadow 0.3s;
+    background-color: #ffffff;
+    width: 100%;
+    resize: vertical; /* Permite redimensionar solo verticalmente */
+    min-height: 80px;
+}
+
+.description-textarea:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.25);
+    outline: none;
+}
+
+/* ------------------------------------------------------------------- */
+/* ENTRADAS EXISTENTES (LaboralEntryDisplay)                           */
+/* ------------------------------------------------------------------- */
+
+.laboral-entry {
+    /* Reutiliza el estilo de listado de entradas */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    margin-bottom: 10px;
+    background-color: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.laboral-entry-summary {
+    flex-grow: 1;
+    margin: 0;
+    font-size: 1rem;
+    cursor: pointer;
+    padding-right: 15px;
+    color: #333;
+}
+
+.laboral-entry-summary:hover {
+    color: #007bff;
+}
+
+.laboral-entry-summary strong {
+    font-weight: 700;
+}
+
+.laboral-entry-actions {
+    display: flex;
+    gap: 8px;
+    /* El estilo del botón 'delete-button' es heredado de EducationalExperience.css */
+}
+
+/* ------------------------------------------------------------------- */
+/* BOTONES DE ACCIÓN (Añadir, Guardar, Cancelar)                       */
+/* ------------------------------------------------------------------- */
+
+/* Los estilos de .form-actions, .add-button, .save-button, .cancel-button,
+   y .delete-button son heredados de EducationalExperience.css */

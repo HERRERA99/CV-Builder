@@ -1,0 +1,132 @@
+/* ------------------------------------------------------------------- */
+/* CONTENEDOR PRINCIPAL DEL CV (Asegúrate de que este wrapper esté      */
+/* envuelto por la clase .cv-document definida en App.css para el A4)  */
+/* ------------------------------------------------------------------- */
+.CV-preview {
+    /* Usamos Inter, definido en el body */
+    font-family: 'Inter', sans-serif;
+    line-height: 1.5;
+    color: #333;
+    padding: 0; /* Ya tenemos padding en .cv-document */
+}
+
+/* ------------------------------------------------------------------- */
+/* CABECERA / INFORMACIÓN GENERAL                                      */
+/* ------------------------------------------------------------------- */
+
+.cv-header {
+    /* --- INICIO DEL CAMBIO SOLICITADO --- */
+    background-color: #f5f5f5; /* Gris pizarra muy claro */
+    padding: 25px 20px; /* Aumenta el padding para que el color luzca */
+    margin: -30px -30px 30px -30px; /* Expande la cabecera al ancho completo del A4, compensando el padding de .CV-preview */
+    /* --- FIN DEL CAMBIO SOLICITADO --- */
+
+    text-align: center;
+    border-bottom: 2px solid #ddd; /* Línea separadora sutil */
+}
+
+.cv-name {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #007bff; /* Color de acento */
+    margin: 0 0 5px 0;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.cv-contact-info {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px; /* Espacio entre los datos de contacto */
+    font-size: 0.9rem;
+    color: #555;
+}
+
+.cv-contact-info span {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+
+/* ------------------------------------------------------------------- */
+/* SECCIONES (Experiencia Laboral / Educación)                         */
+/* ------------------------------------------------------------------- */
+
+.cv-section {
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+
+.cv-section-title {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #007bff;
+    margin-bottom: 15px;
+    padding-bottom: 5px;
+    border-bottom: 2px solid #007bff; /* Línea de color de acento */
+    text-transform: uppercase;
+}
+
+/* ------------------------------------------------------------------- */
+/* ENTRADAS INDIVIDUALES (Laboral y Educación)                         */
+/* ------------------------------------------------------------------- */
+
+.cv-laboral-entry, .cv-education-entry {
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-left: 3px solid #f0f0f0; /* Línea lateral sutil para agrupar */
+    padding-left: 10px;
+}
+
+.cv-entry-main-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+.cv-entry-sub-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    font-size: 0.95rem;
+    color: #555;
+    margin-top: 3px;
+    margin-bottom: 8px;
+}
+
+/* Roles y Títulos (Destacados) */
+.cv-entry-position, .cv-entry-degree {
+    font-size: 1.05rem;
+    color: #333;
+    font-weight: 600;
+}
+
+/* Fechas */
+.cv-entry-dates {
+    font-size: 0.9rem;
+    font-weight: 400;
+    color: #777;
+    white-space: nowrap; /* Evita que las fechas se rompan en dos líneas */
+}
+
+/* Compañía, Escuela y Ubicación */
+.cv-entry-company, .cv-entry-school {
+    font-style: italic;
+    color: #555;
+}
+
+.cv-entry-location {
+    color: #777;
+}
+
+/* Descripción del Puesto */
+.cv-entry-description {
+    font-size: 0.95rem;
+    margin-top: 10px;
+    margin-bottom: 0;
+    padding-left: 5px;
+    border-left: 2px solid #eee;
+}

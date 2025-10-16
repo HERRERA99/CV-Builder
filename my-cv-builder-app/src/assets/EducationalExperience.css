@@ -1,0 +1,172 @@
+/* ------------------------------------------------------------------- */
+/* CONTENEDOR PRINCIPAL Y CABECERA (Acorde a GeneralInfo)              */
+/* ------------------------------------------------------------------- */
+
+.Education {
+    margin-bottom: 30px;
+    padding: 15px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+}
+
+.education-header-toggle {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 0;
+    cursor: pointer;
+    user-select: none; /* Evita selección de texto al hacer clic */
+    transition: background-color 0.2s;
+}
+
+.education-header-toggle:hover {
+    background-color: #f0f0f0;
+    border-radius: 4px;
+}
+
+.education-header-toggle h2 {
+    /* Mantiene el estilo del título de sección del editor */
+    font-size: 1.35rem;
+    font-weight: 600;
+    color: #007bff;
+    margin: 0;
+    padding-bottom: 5px;
+    border-bottom: 2px solid #007bff;
+    line-height: 1.2;
+}
+
+.education-header-toggle span {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #007bff;
+    margin-left: 10px;
+}
+
+/* Contenido Expandido */
+.education-content {
+    margin-top: 20px;
+    padding-top: 10px;
+    border-top: 1px solid #e0e0e0;
+}
+
+/* ------------------------------------------------------------------- */
+/* FORMULARIO DE EDUCACIÓN (EducationForm)                             */
+/* ------------------------------------------------------------------- */
+
+/* Hereda la mayoría de los estilos de .form-group y input de GeneralInfo.css */
+
+.education-form {
+    display: flex;
+    flex-direction: column;
+}
+
+/* ------------------------------------------------------------------- */
+/* ENTRADAS EXISTENTES (EducationEntryDisplay)                         */
+/* ------------------------------------------------------------------- */
+
+.education-entry {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    margin-bottom: 10px;
+    background-color: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.education-entry-summary {
+    flex-grow: 1;
+    margin: 0;
+    font-size: 1rem;
+    cursor: pointer;
+    padding-right: 15px; /* Espacio antes de los botones */
+    color: #333;
+}
+
+.education-entry-summary:hover {
+    color: #007bff;
+}
+
+.education-entry-summary strong {
+    font-weight: 700;
+}
+
+.education-entry-actions {
+    display: flex;
+    gap: 8px;
+}
+
+/* ------------------------------------------------------------------- */
+/* BOTONES DE ACCIÓN (Añadir, Guardar, Cancelar, Borrar)               */
+/* ------------------------------------------------------------------- */
+
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.add-button {
+    width: 100%;
+    padding: 10px;
+    background-color: #28a745; /* Verde para Añadir */
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.3s;
+}
+
+.add-button:hover {
+    background-color: #218838;
+}
+
+.save-button {
+    padding: 10px 20px;
+    background-color: #007bff; /* Azul para Guardar/Actualizar */
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.3s;
+}
+
+.save-button:hover {
+    background-color: #0056b3;
+}
+
+.cancel-button {
+    padding: 10px 20px;
+    background-color: #6c757d; /* Gris para Cancelar */
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.3s;
+}
+
+.cancel-button:hover {
+    background-color: #5a6268;
+}
+
+.delete-button {
+    padding: 5px 10px;
+    background-color: #dc3545; /* Rojo para Borrar */
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: background-color 0.3s;
+}
+
+.delete-button:hover {
+    background-color: #c82333;
+}
